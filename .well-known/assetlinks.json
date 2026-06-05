@@ -1,0 +1,8 @@
+[{
+"relation": ["delegate_permission/common.handle_all_urls"],
+"target": {
+"namespace": "android_app",
+"package_name": "com.winnerforcelb.shop",
+"sha256_cert_fingerprints": ["SHA256: 0D:45:DB:6A:B2:D7:AA:40:BD:09:AA:D0:85:AE:76:EF:AE:48:F7:8D:7C:62:BA:30:54:94:09:AD:D1:FD:CF:67"]
+}
+}]
